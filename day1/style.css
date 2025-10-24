@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+    background-color: antiquewhite;
+    /* text-align: center; */
+}
+.heading{
+    display: flex;
+    justify-content: center;
+    /* border: 2px solid black; */
+       /* border: 2px solid; */
+    padding: 20px;
+}
+.box{
+ border: 2px solid gray;
+ /* width: auto; */
+  margin: auto; 
+ width: 200px;
+ height: auto;
+ border-radius: 30px;
+ padding:20px 10px;
+ /* text-align: center; */
+}
+.box:input{
+    border-radius: 20px;
+    padding: 10px;
+    margin: 20px auto;
+}
